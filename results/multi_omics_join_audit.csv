@@ -1,0 +1,5 @@
+sample_id,batch_id,has_rna,has_prot,pair_completeness
+S1,B1,1,1,Complete_Pair
+S2,B1,1,0,RNA_Only
+S3,B2,1,1,Complete_Pair
+S4,B2,0,1,PROT_Only
